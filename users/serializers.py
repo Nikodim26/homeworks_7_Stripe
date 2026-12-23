@@ -1,14 +1,6 @@
 from django.contrib.auth.password_validation import validate_password
 from rest_framework import serializers
-from users.models import Payment, User
-
-
-class PaymentSerializer(serializers.ModelSerializer):
-
-    class Meta:
-        model = Payment
-        fields = "__all__"
-        read_only_fields = ('user',)
+from users.models import User
 
 
 class UserSerializer(serializers.ModelSerializer):
